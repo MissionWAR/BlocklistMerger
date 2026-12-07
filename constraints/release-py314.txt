@@ -8,9 +8,9 @@ attrs==26.1.0
 certifi==2026.11.20
 charset-normalizer==3.5.3
 colorama==0.4.6
-filelock==4.3.1
+filelock==4.3.2
 frozenlist==1.8.0
-idna==3.20
+idna==3.21
 iniconfig==2.3.1
 multidict==7.2.1
 packaging==26.4
